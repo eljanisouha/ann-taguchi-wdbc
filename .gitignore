@@ -1,0 +1,15 @@
+# notebook cache and checkpoints
+.cache/
+.ipynb_checkpoints/
+# python
+__pycache__/
+*.pyc
+venv/
+.venv/
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+# Word temporary files
+~$*
+*.tmp

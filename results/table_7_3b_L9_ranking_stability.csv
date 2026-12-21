@@ -1,0 +1,13 @@
+seeds_used,factor,Delta_dB,contribution_%,rank
+seeds 0-4,A_neurons,0.0945,59.012,1
+seeds 0-4,B_lr,0.0335,8.4727,3
+seeds 0-4,C_activation,0.0265,4.6328,4
+seeds 0-4,D_batch,0.061,27.8825,2
+seeds 5-9,A_neurons,0.0492,11.805,3
+seeds 5-9,B_lr,0.0898,47.1273,1
+seeds 5-9,C_activation,0.0357,7.9881,4
+seeds 5-9,D_batch,0.0822,33.0796,2
+all 10 seeds,A_neurons,0.0609,30.5255,2
+all 10 seeds,B_lr,0.0549,26.2167,3
+all 10 seeds,C_activation,0.0265,5.5545,4
+all 10 seeds,D_batch,0.0673,37.7032,1

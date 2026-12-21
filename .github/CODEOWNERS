@@ -1,0 +1,5 @@
+# Remplacer USERNAME_MEMBRE1 par le nom d'utilisateur GitHub du Membre 1 (garder le @).
+# Toute PR qui touche au code ou aux résultats demandera la relecture du Membre 1.
+*.ipynb          @USERNAME_MEMBRE1
+/results/        @USERNAME_MEMBRE1
+requirements.txt @USERNAME_MEMBRE1

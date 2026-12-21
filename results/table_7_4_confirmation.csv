@@ -1,0 +1,6 @@
+quantity,value
+grand mean S/N (dB),-0.2715
+predicted S/N at optimum (dB),-0.1634
+confirmed S/N (dB),-0.326
+gap confirmed - predicted (dB),-0.1626
+validation accuracy (%),96.3953

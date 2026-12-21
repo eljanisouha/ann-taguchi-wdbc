@@ -1,0 +1,4 @@
+set,n,malignant_%
+development (tuning),483,37.3
+hold-out test,86,37.2
+total,569,37.3

@@ -1,0 +1,7 @@
+test,metric,mean_tuned,mean_default,difference,p_value
+Wilcoxon signed-rank (30 seeds),accuracy,0.98217,0.98721,-0.00504,0.00162
+Wilcoxon signed-rank (30 seeds),precision,0.98438,1.0,-0.01562,0.00011
+Wilcoxon signed-rank (30 seeds),recall,0.96771,0.96562,0.00208,0.31731
+Wilcoxon signed-rank (30 seeds),f1,0.97589,0.98249,-0.0066,0.01982
+Wilcoxon signed-rank (30 seeds),roc_auc,0.99792,0.99579,0.00212,0.00512
+McNemar exact (seed 0),per-patient correctness,0.97674,0.98837,-0.01163,1.0
