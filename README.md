@@ -54,7 +54,7 @@ Performances moyennes sur le jeu de test (86 patients, 30 seeds) :
 
 ```text
 ann-taguchi-wdbc/
-├── ANN_Taguchi_WDBC.ipynb   # Notebook principal (sections 0 à 12, déjà exécuté)
+├── ANN_Taguchi_WDBC.ipynb   # Notebook principal (sections 0 à 13, déjà exécuté)
 ├── data/                    # Jeu de données WDBC et sa description
 ├── results/                 # Tableaux (CSV), figures (PNG), key_results.json
 ├── docs/
